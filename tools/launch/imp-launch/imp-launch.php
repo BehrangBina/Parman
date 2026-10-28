@@ -417,7 +417,7 @@ final class IMP_Launch {
 		if ( isset( $post['post_content'] ) ) {
 			$post['post_content'] = wp_slash( $post['post_content'] );
 		}
-		$id = isset( $post['ID'] ) ? wp_update_post( $post, true ) : wp_insert_post( $post, true );
+		$id = ! empty( $post['ID'] ) ? wp_update_post( $post, true ) : wp_insert_post( $post, true ); // ID 0 = new
 		if ( is_wp_error( $id ) ) {
 			throw new \RuntimeException( $id->get_error_message() );
 		}
