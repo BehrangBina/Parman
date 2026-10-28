@@ -685,7 +685,10 @@ final class IMP_Launch {
 		if ( empty( $snapshot['pages'] ) ) {
 			throw new \RuntimeException( 'Not a snapshot file.' );
 		}
-		$log = array();
+		if ( untrailingslashit( (string) ( $snapshot['site'] ?? '' ) ) === untrailingslashit( home_url() ) ) {
+			throw new \RuntimeException( 'This snapshot was made on this test site itself — download it on the live site (iranianmonarchy.info) instead.' );
+		}
+		$log = array( 'Snapshot از ' . ( $snapshot['site'] ?? '?' ) . ' — ' . ( $snapshot['time'] ?? '?' ) );
 		foreach ( $snapshot['pages'] as $page ) {
 			$existing = self::find_page( $page['slug'] );
 			self::insert( array( 'ID' => $existing ? $existing->ID : 0, 'post_type' => 'page', 'post_status' => 'publish', 'post_name' => $page['slug'], 'post_title' => $page['title'], 'post_content' => $page['content'] ) );
