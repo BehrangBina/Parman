@@ -45,39 +45,34 @@ first (as a must-use plugin, before anyone opens the copy), password-protect the
 Super Page Cache (Cloudflare key), Optimole, Hyve and Feedzy, set UpdraftPlus to manual with no remote
 storage, deactivate the digest snippet — and delete the copy afterwards (it holds members' personal data).
 
-## 4. Release day on production (≈1 hour, quiet time)
+## 4. Release day on production (≈1–1.5 h, quiet time) — with the launch plugin
 
-1. **Backup** — full UpdraftPlus backup (database + files) and an export of form #3
-   (Fluent Forms → Tools → Export) as a safety copy.
-2. **Upload** the `imp` theme without activating; check it with Appearance → Customize → Live Preview.
-3. **Menus & content** — assign "Desktop menu (IMP)" and "Mobile menu (IMP)"; fill the
-   "PDF file" box (`_imp_pdf`) on the document pages and magazine issues.
-   - **Fee popup:** create a page "هزینه هموندی" with the slug `membership-fee` and the fee text
-     (as in `tools/seed-real-content.php`; today it only exists inside /membership-form-guide/).
-   - **Motto reader:** paste `docs/content/maramname.html` into the page content of "مرامنامه حزب"
-     (Code editor), keeping the dFlip/PDF block if wanted — the reader uses the text, the PDF box
-     the download. Same for the constitution with `docs/content/asasname.html`. The affidavit page
-     already has its text.
-4. **Activate** the theme.
-5. **Form #3** — apply the Figma changes by hand in the Fluent editor (checklist to be written):
-   reorder/relabel to Figma, remove `file-upload`, `input_radio_2`, `description`,
-   `description_2`, `description_3`, `net_promoter_score`; add `whatsapp_consent`.
-   **Do not import** a form: an import creates a new ID and separates it from the existing entries,
-   emails and digest. Field names must stay as they are (see `config/site.php` → `membership`).
-6. **Digest** — deactivate Code Snippet #6 ("IMP - Weekly Membership Digest"). The theme's digest
-   (Tools → IMP membership digest) turns itself on only when the snippet is off — never both.
-7. **Cron** — add a real server cron at IONOS calling `wp-cron.php` every 5–15 min, and
-   `define( 'DISABLE_WP_CRON', true );` in `wp-config.php`. Check the digest page shows a future
-   "next check" date and Site Health shows no failed scheduled events.
-8. **Purge caches** — Super Page Cache / Cloudflare, WP-Optimize, Optimole.
-9. **Smoke test** — pages on phone and desktop, GTranslate, one test submission (office email +
-   welcome email arrive), then delete the test entry.
+The content work is done by the **IMP launch** plugin (`tools/launch/imp-launch`, zip: `dist/imp-launch.zip`):
+Tools → IMP launch lists every step with a preview of exactly what it will change; a step runs only on its
+button, refuses to run twice and has an Undo. Rehearsed on the test site on 2026-10-28 with a snapshot of the
+live site (all steps, Undo of form #3, live menu at 1024–1440 px).
+
+0. **Backup**: UpdraftPlus → Backup Now (database + files) → download. Fluent Forms → Tools → Export form #3.
+1. **Upload** the IMP theme zip (do **not** activate) and make sure IMP launch is the latest version.
+2. Tools → IMP launch: read the previews, then run **A** (fee page), **B** (reader texts), **C** (people + photos),
+   **D** (Nashriye issues). These are invisible or harmless while Neve is active.
+3. **Activate the IMP theme** (Appearance → Themes).
+4. Tools → IMP launch: run **E** (About intro), **I** (Nashriye intro), **H** (GTranslate flags in the header),
+   **F** (form #3 Figma layout, automatic backup), **G** (digest snippet off → theme digest).
+5. **Purge caches**: Super Page Cache / Cloudflare, WP-Optimize, Optimole.
+6. **Check** on phone and desktop: home, About (people + photos), documents + reader, Nashriye (issues 1–2),
+   news, statements, Hamyari + fee popup, contact, membership form (incl. phone + ID upload — Pro fields),
+   GTranslate en/de/fa, menu. One test submission with your own email → office + welcome emails arrive →
+   delete that entry.
+7. Leave IMP launch active for a day (Undo), then deactivate and delete it.
+
+The live menu (primary location) is used as is; on narrower desktops its 9 items shrink to fit beside the logo.
 
 ## 5. Rollback
 
-- Theme: reactivate Neve (about a minute; content and entries are not affected).
-- Digest: reactivate snippet #6.
-- Form: restore #3's fields from the export taken in step 1.
+- Any single step: its **Undo** button (form #3 is restored from the backup the step saved).
+- Whole design: reactivate **Neve** (1 click); then Undo E and I to bring back the old About/Nashriye content.
+- Digest: Undo G (reactivates the snippet). GTranslate: Undo H.
 - Everything: UpdraftPlus restore.
 
 ## 6. Later releases

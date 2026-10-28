@@ -153,3 +153,11 @@
 	}
 	.imp-d-nav__sub a:hover, .imp-d-nav__sub a:focus-visible { color: rgba(255, 255, 255, .55); }
 }
+
+/* Longer menus (the live menu has 9 top items, the design 5): on narrower desktops the items shrink
+   a little so they never reach the logo. */
+@media (min-width: 1024px) and (max-width: 1365px) {
+	.imp-d-nav { gap: 0; }
+	.imp-d-nav__link { padding-inline: clamp(3px, .45vw, 8px); font-size: clamp(12.5px, 1.12vw, 16px); }
+	.imp-d-nav__toggle .imp-icon { width: 24px; height: 24px; }
+}
