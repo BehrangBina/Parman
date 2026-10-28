@@ -1,0 +1,182 @@
+{
+    "groups": [
+        {
+            "name": "دبیران حزب",
+            "order": 10,
+            "mobile": "circles"
+        },
+        {
+            "name": "دبیرخانه و امور هموندی",
+            "order": 20,
+            "mobile": "carousel"
+        },
+        {
+            "name": "سخنگویان حزب",
+            "order": 30,
+            "mobile": "carousel"
+        },
+        {
+            "name": "شورای مدیریت",
+            "order": 40,
+            "mobile": "carousel"
+        }
+    ],
+    "people": [
+        {
+            "name": "دکتر بابک سینا",
+            "order": 1,
+            "meta": {
+                "role": "دبیر نخست",
+                "instagram": "#",
+                "x": "#"
+            },
+            "groups": [
+                "دبیران حزب"
+            ],
+            "photo": "Dr-SinaBabak.png"
+        },
+        {
+            "name": "میترا سالار",
+            "order": 1,
+            "meta": {
+                "role": "دبیرخانه",
+                "instagram": "#",
+                "x": "#"
+            },
+            "groups": [
+                "دبیرخانه و امور هموندی"
+            ],
+            "photo": "MitraSalar.png"
+        },
+        {
+            "name": "آیسان قاسم پور",
+            "order": 1,
+            "meta": {
+                "role": "سخنگو",
+                "instagram": "#",
+                "x": "#"
+            },
+            "groups": [
+                "سخنگویان حزب"
+            ],
+            "photo": "Aysan.png"
+        },
+        {
+            "name": "کوین کوروش آریامهر",
+            "order": 1,
+            "meta": {
+                "role": "",
+                "instagram": "#",
+                "x": "#"
+            },
+            "groups": [
+                "شورای مدیریت"
+            ],
+            "photo": ""
+        },
+        {
+            "name": "دکتر مسعود زمانی",
+            "order": 2,
+            "meta": {
+                "role": "دبیر دوم",
+                "instagram": "#",
+                "x": "#"
+            },
+            "groups": [
+                "دبیران حزب"
+            ],
+            "photo": "Masood-Zamani.png"
+        },
+        {
+            "name": "امید رکنی",
+            "order": 2,
+            "meta": {
+                "role": "سخنگو",
+                "instagram": "#",
+                "x": "#"
+            },
+            "groups": [
+                "سخنگویان حزب"
+            ],
+            "photo": "OmidRokni.png"
+        },
+        {
+            "name": "مهندس مینا چنگیزی",
+            "order": 2,
+            "meta": {
+                "role": "",
+                "instagram": "#",
+                "x": "#"
+            },
+            "groups": [
+                "شورای مدیریت"
+            ],
+            "photo": "Chengizi.png"
+        },
+        {
+            "name": "مهندس رضا پایگانی",
+            "order": 3,
+            "meta": {
+                "role": "",
+                "instagram": "#",
+                "x": "#"
+            },
+            "groups": [
+                "شورای مدیریت"
+            ],
+            "photo": "Paygani.png"
+        },
+        {
+            "name": "دکتر یحیی نوروزی",
+            "order": 4,
+            "meta": {
+                "role": "",
+                "instagram": "#",
+                "x": "#"
+            },
+            "groups": [
+                "شورای مدیریت"
+            ],
+            "photo": ""
+        },
+        {
+            "name": "دکتر بهمن شاهنگیان",
+            "order": 5,
+            "meta": {
+                "role": "",
+                "instagram": "#",
+                "x": "#"
+            },
+            "groups": [
+                "شورای مدیریت"
+            ],
+            "photo": ""
+        },
+        {
+            "name": "مهندس عباس لسانی",
+            "order": 6,
+            "meta": {
+                "role": "",
+                "instagram": "#",
+                "x": "#"
+            },
+            "groups": [
+                "شورای مدیریت"
+            ],
+            "photo": "Lesani.png"
+        },
+        {
+            "name": "مهندس امین قادری",
+            "order": 7,
+            "meta": {
+                "role": "",
+                "instagram": "#",
+                "x": "#"
+            },
+            "groups": [
+                "شورای مدیریت"
+            ],
+            "photo": ""
+        }
+    ]
+}
