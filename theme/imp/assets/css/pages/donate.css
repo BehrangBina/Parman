@@ -17,7 +17,6 @@
 	font: 700 16px/1.55 var(--imp-font);
 	color: var(--imp-blue);
 }
-.imp-block__text--gap { margin-block-start: 58px; }
 
 .imp-info {
 	display: inline-flex;
@@ -34,15 +33,6 @@
 }
 .imp-info__icon { display: block; width: 16px; height: 16px; }
 
-.imp-textlink {
-	display: inline-block;
-	padding: 8px;
-	font: 400 16px/1.55 var(--imp-font);
-	color: var(--imp-blue);
-	text-decoration: underline;
-	text-underline-offset: 4px;
-}
-
 @media (min-width: 1024px) {
 	/* Figma desktop Hamyari (1181:5330): the same blocks in a centred ~590px column */
 	.imp-block { width: min(590px, 100%); margin-inline: auto; margin-block-start: 64px; }
@@ -51,6 +41,4 @@
 	.imp-block__title { font-size: 22px; }
 	.imp-block__text { font-size: 17px; line-height: 1.8; }
 	.imp-info { font-size: 13px; }
-	.imp-textlink { font-size: 17px; }
-	.imp-textlink:hover { color: var(--imp-blue-hover); text-decoration-thickness: 2px; }
 }

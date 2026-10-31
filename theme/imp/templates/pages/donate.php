@@ -26,20 +26,21 @@ defined( 'ABSPATH' ) || exit;
 			<span class="imp-info__icon"><?php imp_icon( 'info' ); ?></span>
 			<?php echo esc_html_x( 'درباره هزینه هموندی', 'donate', 'imp' ); ?>
 		</button>
+
+		<?php // Pays the fee on Donorbox (the live page's "پرداخت حق هموندی" link). ?>
+		<a class="imp-btn imp-btn--gold imp-block__btn" href="<?php echo esc_url( $args['donorbox_membership'] ); ?>" target="_blank" rel="noopener"><?php echo esc_html_x( 'پرداخت هموندی', 'donate', 'imp' ); ?></a>
 	</section>
 
-	<?php // Figma: "کمک‌های مالی" block (Icon-wallet 1023:3966 …); the fee is paid from its gold button. ?>
+	<?php // Figma: "کمک‌های مالی" block (Icon-wallet 1023:3966 …). ?>
 	<section class="imp-block">
 		<span class="imp-block__icon"><?php imp_icon( 'wallet' ); ?></span>
 		<h2 class="imp-block__title"><?php echo esc_html_x( 'کمک‌های مالی', 'donate', 'imp' ); ?></h2>
-		<a class="imp-btn imp-btn--gold imp-block__btn" href="<?php echo esc_url( $args['donorbox_membership'] ); ?>" target="_blank" rel="noopener"><?php echo esc_html_x( 'همیاری', 'donate', 'imp' ); ?></a>
-
-		<p class="imp-block__text imp-block__text--gap">
+		<p class="imp-block__text">
 			<?php echo esc_html_x( 'ازکنش‌ها، برنامه‌ها و سازوکارهای پارمان(حزب)، میتوانید از طریق سامانه امن', 'donate', 'imp' ); ?>
 			<span dir="ltr">“donorbox”</span><br>
 			<?php echo esc_html_x( 'در خارج از کشور، پارمان را یاری نمایید.', 'donate', 'imp' ); ?>
 		</p>
-		<a class="imp-textlink" href="<?php echo esc_url( $args['donorbox_donation'] ); ?>" target="_blank" rel="noopener"><?php echo esc_html_x( 'لطفا اینجا کلیک‌کنید', 'donate', 'imp' ); ?></a>
+		<a class="imp-btn imp-btn--gold imp-block__btn" href="<?php echo esc_url( $args['donorbox_donation'] ); ?>" target="_blank" rel="noopener"><?php echo esc_html_x( 'پرداخت کمک‌های مالی', 'donate', 'imp' ); ?></a>
 	</section>
 
 	<?php imp_component( 'fee-dialog', array( 'html' => $args['fee_html'] ) ); ?>
