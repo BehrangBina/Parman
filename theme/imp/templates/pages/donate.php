@@ -4,7 +4,7 @@
  *
  * @package IMP
  *
- * @var array $args { title, membership_form_url, donorbox_membership, donorbox_donation, fee_html }
+ * @var array $args { title, donorbox_membership, donorbox_donation, fee_html }
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -27,7 +27,8 @@ defined( 'ABSPATH' ) || exit;
 			<?php echo esc_html_x( 'درباره هزینه هموندی', 'donate', 'imp' ); ?>
 		</button>
 
-		<a class="imp-btn imp-btn--gold" href="<?php echo esc_url( $args['membership_form_url'] ); ?>"><?php echo esc_html_x( 'تکمیل فرم', 'donate', 'imp' ); ?></a>
+		<?php // Pays the fee on Donorbox, as the live page's "پرداخت حق هموندی" link did (not the membership form). ?>
+		<a class="imp-btn imp-btn--gold" href="<?php echo esc_url( $args['donorbox_membership'] ); ?>" target="_blank" rel="noopener"><?php echo esc_html_x( 'تکمیل فرم', 'donate', 'imp' ); ?></a>
 	</section>
 
 	<?php // Figma: "کمک‌های مالی" block (Icon-wallet 1023:3966 …). ?>

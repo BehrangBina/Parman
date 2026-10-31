@@ -25,7 +25,6 @@ final class Donate_Controller {
 	public static function data() {
 		return array(
 			'title'               => get_the_title( get_queried_object_id() ),
-			'membership_form_url' => Config::page_url( 'membership_form' ),
 			'donorbox_membership' => Config::get( 'links.donorbox_membership' ),
 			'donorbox_donation'   => Config::get( 'links.donorbox_donation' ),
 			'fee_html'            => Fee_Content::html(),
