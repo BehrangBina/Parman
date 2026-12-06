@@ -8,6 +8,9 @@
 .imp-guide .nv-content-wrap :is(p, li) { font: 700 16px/1.55 var(--imp-font); color: var(--imp-blue); }
 .imp-guide .nv-content-wrap h2 { margin-block: 24px 8px; font: 900 22px/1.5 var(--imp-font); color: var(--imp-blue); }
 .imp-guide .nv-content-wrap :is(h3, h4) { margin-block: 32px 8px; font: 900 18px/1.55 var(--imp-font); color: var(--imp-blue); }
+/* Opening heading centred, with an empty line above it and below the subheading that follows */
+.imp-guide .nv-content-wrap > h2:first-child { margin-block-start: 52px; text-align: center; }
+.imp-guide .nv-content-wrap > h2:first-child + h3 { margin-block-end: 36px; }
 
 /* Editor buttons → the Hamyari gold button (the editor stores a gradient inline, hence !important) */
 .imp-guide .wp-block-buttons { justify-content: center; margin-block: 32px; }
