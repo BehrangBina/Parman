@@ -38,7 +38,8 @@ final class Layout {
 
 	/**
 	 * Marks pages rendered by this theme (CSS hides Neve's header/footer), and the membership
-	 * guide, whose editor content gets the Hamyari text and button styles.
+	 * guide, whose editor content gets the Hamyari text and button styles, and the party documents
+	 * page, whose editor buttons get the home page's document-button look.
 	 *
 	 * @param string[] $classes Body classes.
 	 * @return string[]
@@ -47,6 +48,9 @@ final class Layout {
 		$classes[] = 'imp-enabled';
 		if ( is_page( Config::get( 'pages.membership_guide' ) ) ) {
 			$classes[] = 'imp-guide';
+		}
+		if ( is_page( Config::get( 'pages.party_documents' ) ) ) {
+			$classes[] = 'imp-party-docs';
 		}
 		return $classes;
 	}

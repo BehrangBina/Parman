@@ -1,0 +1,55 @@
+/*
+ * Party documents (/party-documents/): a plain editor page whose three buttons
+ * (اساسنامه، سوگندنامه، مرامنامه، آیین نامه) get the home page's blue-outline document buttons
+ * (components/buttons.css .imp-btn--blue-outline, laid out like pages/home.css .imp-docs),
+ * with three empty lines above them. The editor stores a gradient inline, hence !important.
+ * Mobile-first: base rules for phones, then the ≥1024px desktop rules.
+ */
+
+.imp-party-docs .nv-content-wrap > .wp-block-buttons {
+	margin: 81px auto 0; /* three empty lines (3 × 27px) */
+	width: min(242px, 100% - 64px);
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+.imp-party-docs .wp-block-buttons > .wp-block-button { width: 100%; margin: 0; }
+.imp-party-docs .wp-block-button__link {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	padding: 8px 24px;
+	border: 2px solid var(--imp-blue);
+	border-radius: var(--imp-radius);
+	background: transparent !important;
+	color: var(--imp-blue) !important;
+	font: 700 16px/1.5 var(--imp-font);
+	text-decoration: none;
+	box-shadow: var(--imp-shadow);
+}
+.imp-party-docs .wp-block-button__link:hover,
+.imp-party-docs .wp-block-button__link:focus-visible { filter: brightness(1.1); }
+
+@media (min-width: 1024px) {
+	.imp-party-docs .nv-content-wrap > .wp-block-buttons {
+		flex-direction: row;
+		justify-content: center;
+		width: auto;
+		gap: 26px; /* the home row's spacing; a fixed 592px row is too narrow for four buttons */
+	}
+	.imp-party-docs .wp-block-buttons > .wp-block-button { flex: none; width: auto; }
+	.imp-party-docs .wp-block-button__link {
+		height: 64px;
+		padding: 12px 48px;
+		border-width: 3px;
+		border-radius: 20px;
+		font-size: 20px;
+		transition: background-color .15s ease, color .15s ease;
+	}
+	.imp-party-docs .wp-block-button__link:hover {
+		background: var(--imp-blue) !important;
+		color: var(--imp-white) !important;
+		filter: none;
+	}
+}

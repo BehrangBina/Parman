@@ -26,6 +26,7 @@ return array(
 		'membership_form'  => 'membership-form',
 		'membership_guide' => 'membership-form-guide', // plain page, styled like Hamyari (components/guide.css)
 		'membership_fee'   => 'membership-fee', // its content is shown in the "درباره هزینه هموندی" popup
+		'party_documents'  => 'party-documents', // plain page, buttons like the home doc buttons (components/party-documents.css)
 	),
 
 	// External links.

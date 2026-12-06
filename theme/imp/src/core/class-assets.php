@@ -39,6 +39,7 @@ final class Assets {
 		'dialog',
 		'fluent-forms',
 		'guide',
+		'party-documents',
 		'footer',
 		'language-switcher',
 	);
