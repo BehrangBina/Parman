@@ -16,15 +16,16 @@ return array(
 
 	// WordPress page slugs the theme links to (resolved to permalinks at runtime).
 	'pages'      => array(
-		'donate'          => 'donate',
-		'about'           => 'about-us',
-		'contact'         => 'bcd31-contact-us', // live slug
-		'constitution'    => 'party-constitution',
-		'affidavit'       => 'affidavit',
-		'motto'           => 'partys-motto',
-		'news'            => 'news',
-		'membership_form' => 'membership-form',
-		'membership_fee'  => 'membership-fee', // its content is shown in the "درباره هزینه هموندی" popup
+		'donate'           => 'donate',
+		'about'            => 'about-us',
+		'contact'          => 'bcd31-contact-us', // live slug
+		'constitution'     => 'party-constitution',
+		'affidavit'        => 'affidavit',
+		'motto'            => 'partys-motto',
+		'news'             => 'news',
+		'membership_form'  => 'membership-form',
+		'membership_guide' => 'membership-form-guide', // plain page, styled like Hamyari (components/guide.css)
+		'membership_fee'   => 'membership-fee', // its content is shown in the "درباره هزینه هموندی" popup
 	),
 
 	// External links.

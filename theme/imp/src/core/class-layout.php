@@ -37,13 +37,17 @@ final class Layout {
 	}
 
 	/**
-	 * Marks pages rendered by this theme (CSS hides Neve's header/footer).
+	 * Marks pages rendered by this theme (CSS hides Neve's header/footer), and the membership
+	 * guide, whose editor content gets the Hamyari text and button styles.
 	 *
 	 * @param string[] $classes Body classes.
 	 * @return string[]
 	 */
 	public static function body_class( $classes ) {
 		$classes[] = 'imp-enabled';
+		if ( is_page( Config::get( 'pages.membership_guide' ) ) ) {
+			$classes[] = 'imp-guide';
+		}
 		return $classes;
 	}
 

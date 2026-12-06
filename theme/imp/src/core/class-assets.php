@@ -38,6 +38,7 @@ final class Assets {
 		'pagination',
 		'dialog',
 		'fluent-forms',
+		'guide',
 		'footer',
 		'language-switcher',
 	);

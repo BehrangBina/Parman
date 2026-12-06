@@ -1,0 +1,32 @@
+/*
+ * Membership guide (/membership-form-guide/): a plain editor page given the Hamyari look —
+ * the same blue, weights and sizes (pages/donate.css) and the gold button (components/buttons.css).
+ * Mobile-first: base rules for phones, then the ≥1024px desktop rules.
+ */
+
+.imp-guide .nv-content-wrap { color: var(--imp-blue); font-family: var(--imp-font); }
+.imp-guide .nv-content-wrap :is(p, li) { font: 700 16px/1.55 var(--imp-font); color: var(--imp-blue); }
+.imp-guide .nv-content-wrap h2 { margin-block: 24px 8px; font: 900 22px/1.5 var(--imp-font); color: var(--imp-blue); }
+.imp-guide .nv-content-wrap :is(h3, h4) { margin-block: 32px 8px; font: 900 18px/1.55 var(--imp-font); color: var(--imp-blue); }
+
+/* Editor buttons → the Hamyari gold button (the editor stores a gradient inline, hence !important) */
+.imp-guide .wp-block-buttons { justify-content: center; margin-block: 32px; }
+.imp-guide .wp-block-button__link {
+	padding: 8px 24px;
+	border: 0;
+	border-radius: var(--imp-radius);
+	background: var(--imp-gold) !important;
+	color: var(--imp-blue);
+	font: 700 16px/1.5 var(--imp-font);
+	text-decoration: none;
+	box-shadow: 0 2px 2px rgba(0, 0, 0, .15);
+}
+.imp-guide .wp-block-button__link:hover,
+.imp-guide .wp-block-button__link:focus-visible { color: var(--imp-blue); filter: brightness(1.1); }
+
+@media (min-width: 1024px) {
+	.imp-guide .nv-content-wrap :is(p, li) { font-size: 17px; line-height: 1.8; }
+	.imp-guide .nv-content-wrap h2 { font-size: 26px; }
+	.imp-guide .nv-content-wrap :is(h3, h4) { font-size: 22px; }
+	.imp-guide .wp-block-button__link { border-radius: 20px; font-size: 20px; }
+}
